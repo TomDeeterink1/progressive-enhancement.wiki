@@ -1,5 +1,5 @@
 ## FAQ
-###html
+### html
 In principe werkt de `details` gewoon als een uitklap element, dus deze wordt door html als een voor gestylde dropdown ingeladen. Hierdoor blijft de basis functie van het element bestaan.
 
 ## Switch
