@@ -34,4 +34,6 @@ Ik heb bij alle elementen zoveel mogelijk standaard css gebruikt, zonder te veel
 Ook voor de carousel heb ik eigenlijk geen extra css geschreven. Wel heb ik een js functie geschreven voor de buttons die de carousel moeten scrollen. Als de gebruiker geen js heeft kan diegene de carousel ook gewoon scrollen met zijn muis of vinger.
 
 
-## 
+## Resultaat
+
+Ik heb zoveel mogelijk simpele css en html gebruikt, waardoor de elementen voor de meeste gebruikers 92 - 95% bruikbaar is.
