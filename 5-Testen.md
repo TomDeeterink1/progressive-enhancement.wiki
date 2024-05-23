@@ -10,6 +10,8 @@ Ik heb bij alle elementen zoveel mogelijk standaard css gebruikt, zonder te veel
 
 Dit is hier niet echt van toepassing, aangezien de css niet heel funzig is.
 
+### Pleasurable laag
+
 ## Switch
 ### html
 In principe werkt de `checkbox` gewoon als een aan/uit, dus deze wordt door html als een checkbox ingeladen. Hierdoor blijft de basis functie van het element bestaan.
@@ -20,6 +22,8 @@ Ik heb bij alle elementen zoveel mogelijk standaard css gebruikt, zonder te veel
 
 ### extra css/js
 Ik heb met een `::before` de switch button werkend gemaakt, deze code is wel gewoon goed ondersteund door de meeste browsers.
+
+### Pleasurable laag
 
 ## Carousel
 
@@ -33,7 +37,9 @@ Ik heb bij alle elementen zoveel mogelijk standaard css gebruikt, zonder te veel
 ### extra css/js
 Ook voor de carousel heb ik eigenlijk geen extra css geschreven. Wel heb ik een js functie geschreven voor de buttons die de carousel moeten scrollen. Als de gebruiker geen js heeft kan diegene de carousel ook gewoon scrollen met zijn muis of vinger.
 
+### Pleasurable laag
 
 ## Resultaat
 
 Ik heb zoveel mogelijk simpele css en html gebruikt, waardoor de elementen voor de meeste gebruikers 92 - 95% bruikbaar is.
+
