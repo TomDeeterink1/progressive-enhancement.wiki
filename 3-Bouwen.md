@@ -39,6 +39,49 @@
 		<input type="checkbox" id="html" name="fav_language" value="HTML">
 
 ```
+### switch versie 2
+
+In de 2de versie van deze switch heb ik een day/light switch gemaakt voor bijvoorbeeld een light/dark mode. Ik heb het via progressive enhancement opgebouwd, en daarna pleasurable gemaakt met css.
+
+```css
+
+&::before{
+					transition: 0.35s ease-out;
+					padding: 12.25px 7.41px;;
+					content: "Aan";
+					font-size: 1em;
+					position: absolute;
+					font-weight: 600;
+					background: rgb(224,255,18);
+					background: linear-gradient(183deg, rgba(224,255,18,1) 0%, rgba(232,213,72,1) 47%, rgba(241,218,76,1) 100%);
+					margin-left: 5px;
+					border-radius: 100%;
+					border: 1px wavy black;
+					margin-top: 5px;
+					color: rgba(211, 211, 211, 0);
+					box-shadow: 1px 1px 33px 0px rgba(251, 218, 67, 0.481);
+					z-index: 3;
+					
+				}
+				&:checked::before{
+					padding: 12.25px 7.41px;;
+					content: "Aan";
+					font-size: 1em;
+					position: absolute;
+					font-weight: 600;
+					background: rgb(176,176,176);
+					background: linear-gradient(183deg, rgba(176,176,176,1) 0%, rgba(100,121,125,1) 47%, rgba(110,121,124,1) 100%);
+					margin-left: 74px;
+					border-radius: 100%;
+					/* transition: ease-in 0.35s; */
+					color: rgba(211, 211, 211, 0);
+					box-shadow: -7px 1px 22px 0px rgba(209, 209, 209, 0.564);
+					transition: ease-in 0.25s;
+					
+					
+				}
+```
+
 
 ## Carousel
 
